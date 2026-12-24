@@ -220,23 +220,23 @@ export const HARDWARE_SPECS = [
 export const ONBOARDING_STEPS = [
   {
     num: "01",
-    title: "Submit order form",
+    title: "Submit Order",
     description: "Pick CLI or GUI in our Google Form.",
   },
   {
     num: "02",
-    title: "Server setup",
-    description: "We deploy your VM on Proxmox VE and Cloud-Init within 10 minutes to 1 hour.",
+    title: "VPS Setup",
+    description: "We deploy your VPS within 10 minutes to 1 hour.",
   },
   {
     num: "03",
-    title: "WhatsApp handover",
+    title: "WhatsApp Handover",
     description:
       "We send your SSH or RDP login details on WhatsApp. Message the same chat anytime you need help.",
   },
   {
     num: "04",
-    title: "Monitor & upgrade",
+    title: "Monitor & Upgrade",
     description:
       "We keep an eye on usage and can upgrade your server specs when you need more room.",
   },
@@ -245,19 +245,19 @@ export const ONBOARDING_STEPS = [
 export const FAQS = [
   {
     q: "How do I purchase a VPS?",
-    a: "Click any Purchase button to open our Google Form, choose your plan, and submit your details. We'll message you on WhatsApp to confirm payment in Ringgit and start setting up your server. No credit card needed.",
+    a: "Click any Purchase button to open our Google Form, choose your plan, fill-in your details, pay the total cost, and submit the form. We'll confirm the payment in Ringgit Malaysia, only then we will start setting up your VPS. No credit card needed.",
   },
   {
     q: "How long does setup take?",
-    a: "Usually between 10 minutes and 1 hour. Once your VM is ready on Proxmox VE, we send your SSH or RDP login details straight to your WhatsApp.",
+    a: "Usually between 10 minutes and 1 hour. Once your VPS is ready, we will send your SSH or RDP login details straight to your WhatsApp.",
   },
   {
     q: "CLI Edition vs GUI Edition — which should I pick?",
-    a: "Pick CLI (Ubuntu Server LTS or Debian) if you're comfortable using SSH for web apps, APIs, Docker, IoT projects, or n8n. Pick GUI (Ubuntu Desktop 26.04) if you want a normal desktop screen over RDP/VNC.",
+    a: "Pick CLI (Ubuntu Server LTS) if you're comfortable using SSH for web apps, APIs, Docker, IoT projects, or n8n. Pick GUI (Ubuntu Desktop 26.04) if you want a normal desktop screen experience over RDP/VNC.",
   },
   {
     q: "Are there hidden bandwidth fees or auto-renewals?",
-    a: "No. Prices are flat in Ringgit with unmetered bandwidth and no automatic renewals.",
+    a: "No. Prices are flat in Ringgit Malaysia with unmetered bandwidth and no automatic renewals (no subscribtion traps).",
   },
   {
     q: "Are backups and upgrades included?",
